@@ -1,0 +1,20 @@
+{
+  "name": "ai-seo-skills",
+  "interface": {
+    "displayName": "AI SEO Skills"
+  },
+  "plugins": [
+    {
+      "name": "ai-seo-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ai-seo-skills",
+  "description": "12 free AI SEO skills for Claude Code, Codex, Grok Build (formerly Cursor) and Antigravity: track AI visibility across ChatGPT, Claude, Gemini, Perplexity and AI Overviews, reality-check keywords against the live SERP, protect pages AI Overviews cite, catch keyword cannibalization, diagnose Search Console drops and more.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ryan Doser",
+    "url": "https://ryandoser.com/"
+  },
+  "homepage": "https://ryandoser.com/",
+  "repository": "https://github.com/rdoser13/ai-seo-skills",
+  "license": "MIT",
+  "skills": "./skills/"
+}
